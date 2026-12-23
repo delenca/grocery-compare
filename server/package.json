@@ -1,13 +1,18 @@
 {
   "name": "grocery-proxy",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
-  "description": "Tiny allow-listed proxy so Grocery Compare can reach Coles from a different network.",
+  "description": "Tiny allow-listed proxy and JSON API so Grocery Compare can reach Coles from a different network.",
   "engines": {
     "node": ">=18"
   },
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node test-parser.mjs",
+    "install-browser": "playwright install chromium"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.49.0"
   }
 }
