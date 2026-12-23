@@ -1,0 +1,11 @@
+# Render Blueprint: deploy the Coles proxy with "New -> Blueprint".
+# The proxy URL is then pasted into the app's Settings -> Coles proxy field.
+services:
+  - type: web
+    name: grocery-proxy
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
